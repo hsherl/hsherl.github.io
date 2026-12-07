@@ -4,7 +4,7 @@ date: ""
 layout: "single"
 ---
 
-![Profile picture, December 2026](img/hrs53_profile.png)
+![Profile picture, December 2026](img/hrs53_profile.jpg)
 
 I am a PhD candidate in Philosophy at St. John's College, University of Cambridge, and a Gates Cambridge Scholar.  
 
