@@ -8,8 +8,9 @@ Publications:
 
 <!-- - Sherling, H. R. (2026). Disease as integrated dysfunction. *Philosophy of Science*. [doi:10.1017/psa.2026.10283](https://doi.org/10.1017/psa.2026.10283) [[Preprint]](/papers/sherling-2026-disease-as-integrated-dysfunction.pdf)
  -->
-- Sherling, H. R. (In press). Disease as integrated dysfunction. *Philosophy of Science*. Accepted 14 August 2026. [[Preprint]](/papers/sherling-2026-disease-as-integrated-dysfunction.pdf) 
+- Sherling, H. R. (2026). Disease as Integrated Dysfunction. *Philosophy of Science*. [doi:10.1017/psa.2026.10283](https://doi.org/10.1017/psa.2026.10283) [[Preprint]](/papers/sherling-2026-disease-as-integrated-dysfunction.pdf) 
 - Sherling, H. R. (2026). Change in looping effects. *Philosophical Psychology*, 1–18. [doi:10.1080/09515089.2026.2718428](https://doi.org/10.1080/09515089.2026.2718428)
+- Sherling, H. R. (2026). George Ikkos, Thomas Becker (Eds.): Psychiatry after Kraepelin. *Phenomenological Reviews*. [[link](https://reviews.ophen.org/2026/12/02/psychiatry-after-kraepelin-2/)]
 - Peters, U., Sherling, H. R., & Chin-Yee, B. (2024). Hasty generalizations and generics in medical research: A systematic review. *PLOS ONE*, 19(7), e0306749. [doi:10.1371/journal.pone.0306749](https://doi.org/10.1371/journal.pone.0306749)
 - Sherling, H. R., & Swinn, E. (2023). Philosophers in Schools: An assessment of the ongoing partnership between The Philosophy Foundation and King’s College London’s Philosophy Department. *Journal of Philosophy in Schools*, 10(2). [doi:10.46707/jps.v10i2.194](https://doi.org/10.46707/jps.v10i2.194)
 {.bib}
@@ -28,6 +29,10 @@ In-progress collaborations with Ben Chin-Yee:
 _Manuscripts available upon request._
 
 Presentations: 
+
+*What makes mental disorder mental?*
+
+- Philosophy of Science, Mathematics, and Logic Workshop, University of Bergen [[link](https://www.uib.no/en/research/research-groups/philosophy-of-science-and-mathematics/events/bergen-philosophy-of-science-mathematics-and-logic-workshop)] (2026)
 
 *Disease as integrated dysfunction*
 
