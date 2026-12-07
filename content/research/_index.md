@@ -6,8 +6,6 @@ layout: "post"
 
 Publications: 
 
-<!-- - Sherling, H. R. (2026). Disease as integrated dysfunction. *Philosophy of Science*. [doi:10.1017/psa.2026.10283](https://doi.org/10.1017/psa.2026.10283) [[Preprint]](/papers/sherling-2026-disease-as-integrated-dysfunction.pdf)
- -->
 - Sherling, H. R. (2026). Disease as Integrated Dysfunction. *Philosophy of Science*. [doi:10.1017/psa.2026.10283](https://doi.org/10.1017/psa.2026.10283) [[Preprint]](/papers/sherling-2026-disease-as-integrated-dysfunction.pdf) 
 - Sherling, H. R. (2026). Change in looping effects. *Philosophical Psychology*, 1–18. [doi:10.1080/09515089.2026.2718428](https://doi.org/10.1080/09515089.2026.2718428)
 - Sherling, H. R. (2026). George Ikkos, Thomas Becker (Eds.): Psychiatry after Kraepelin. *Phenomenological Reviews*. [[link](https://reviews.ophen.org/2026/12/02/psychiatry-after-kraepelin-2/)]

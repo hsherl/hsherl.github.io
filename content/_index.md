@@ -4,7 +4,7 @@ date: ""
 layout: "single"
 ---
 
-![Barga with Noodles](img/bargabug.jpeg)
+![Profile picture, December 2026](img/hrs53_profile.png)
 
 I am a PhD candidate in Philosophy at St. John's College, University of Cambridge, and a Gates Cambridge Scholar.  
 
