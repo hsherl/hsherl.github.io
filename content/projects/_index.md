@@ -9,7 +9,7 @@ Societies and reading groups
 - Ox-Cam-Lon Philosophy of Medicine Society (2026–)
     - With Johanna Silva-Stüger
 - Cambridge-London Philosophy of Medicine Society (Cambridge and KCL, 2023–25)
-    - With Rivkah Hatchwell and Harriet Fagerberg as the Cambridge
+    - With Rivkah Hatchwell and Harriet Fagerberg
     - Speakers (commentators): Rivkah Hatchwell & David Papineau, KCL (Cristian Larroulet-Philippi, Cambridge); Harriet Fagerberg, LSE (Pablo Hubacher-Haerle, Cambridge); Hamed Tabatabaei Ghomi, KCL (Alexander Bird, Cambridge); Miriam Solomon, Cambridge (Gareth Owen, KCL)
     - Succeeded by the Ox-Cam-Lon Philosophy of Medicine Society (2025–)
 - Psychiatry and Human Nature Reading Group & Book Symposium (Cambridge, 2025)
