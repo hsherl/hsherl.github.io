@@ -15,11 +15,12 @@ Publications:
 
 In progress: 
 
-- 'What makes mental disorder mental?' (Manuscript). 
-- 'Taxonomic choice'. (Manuscript). 
-- 'Natural kinds in psychiatry'. (Manuscript). 
+- 'Health as hospitality' (in preparation). 
+- 'What makes mental disorder mental?' (PhD chapter, manuscript). 
+- 'Taxonomic choice'. (PhD chapter, manuscript). 
+- 'Natural kinds in psychiatry'. (PhD chapter, manuscript). 
 
-In-progress collaborations with Ben Chin-Yee: 
+In-progress collaborations with [Ben Chin-Yee](https://www.benchinyee.com): 
 
 - 'Making room for trust: Against "explainable AI"'. (Manuscript). 
 - 'Clinical communication: A model for scientific assertion?' (Manuscript). 
@@ -28,9 +29,15 @@ _Manuscripts available upon request._
 
 Presentations: 
 
+*Health as hospitality*
+
+- Instituttseminar, University of Bergen (28 January 2027)
+
 *What makes mental disorder mental?*
 
+- Interseminar, Senter for vitenskapsteori, University of Bergen (5 January 2027)
 - Philosophy of Science, Mathematics, and Logic Workshop, University of Bergen [[link](https://www.uib.no/en/research/research-groups/philosophy-of-science-and-mathematics/events/bergen-philosophy-of-science-mathematics-and-logic-workshop)] (2026)
+- Psyphi Reading Group, Cambridge (2026)
 
 *Disease as integrated dysfunction*
 
