@@ -37,7 +37,7 @@ Presentations:
 
 - Department Seminar, Centre for the Study of the Sciences and the Humanities, University of Bergen (upcoming: 5 January 2027)
 - Philosophy of Science, Mathematics, and Logic Workshop, University of Bergen (2026)
-- PsyPhi Reading Group, Department of History and Philosophy of Science, University of Cambridge (2026)
+- Psy-Phi Reading Group, Department of History and Philosophy of Science, University of Cambridge (2026)
 
 *Disease as integrated dysfunction*
 
