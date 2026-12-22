@@ -15,7 +15,7 @@ Publications:
 
 In progress: 
 
-- 'Health as hospitality' (in preparation). 
+- 'Health as hospitality' (in preparation; first paper of postdoctoral project). 
 - 'What makes mental disorder mental?' (PhD chapter, manuscript). 
 - 'Taxonomic choice' (PhD chapter, manuscript). 
 - 'Natural kinds in psychiatry' (PhD chapter, manuscript). 
