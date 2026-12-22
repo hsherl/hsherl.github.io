@@ -1,5 +1,5 @@
 ---
-title: "Part II Epistemology and Metaphysics of Science"
+title: "Part IB Epistemology and Metaphysics of Science"
 date: "2022-12-16"
 layout: "single"
 mathjax: true
@@ -7,13 +7,13 @@ mathjax: true
 
 [Back to all seminars](../).
 
-# Part II Epistemology and Metaphysics of Science
+# Part IB Epistemology and Metaphysics of Science
 
 **Laws of Nature**
 
 *Week 2: Causation*
 
-- Hume, D. (1902). *An Enquiry Concerning Human Understanding*. Project Gutenberg. $\S$VII.  
+- Hume, D. (1902). *An Enquiry Concerning Human Understanding*. Project Gutenberg. Section VII.
 
 *Week 3: Laws*
 
@@ -23,7 +23,7 @@ mathjax: true
 
 *Week 4: Nagelian Reduction*
 
-- Dizadji-Bahmani, F., Frigg, R., and Hartmann, S. (2010). Who’s Afraid of Nagelian Reduction? *Erkenntnis*, 73(3), 393–412.
+- Dizadji-Bahmani, F., Frigg, R., & Hartmann, S. (2010). Who’s Afraid of Nagelian Reduction? *Erkenntnis*, 73(3), 393–412.
 
 **Pragmatism**
 
@@ -34,7 +34,7 @@ mathjax: true
 
 *Week 6: Dewey*
 
-- Dewey, J. (1939). *Logic: The Theory of Inquiry*. New York: Henry Holt and Company. Chapter 6 ('The Pattern of Inquiry', pp. 101--119). 
+- Dewey, J. (1939). *Logic: The Theory of Inquiry*. Henry Holt and Company. Chapter 6 ('The Pattern of Inquiry', pp. 101–119).
 
 **Realism**
 

@@ -18,19 +18,19 @@ Questions:
 
 Primary reading:
 
-- Bernard Williams, 'Internal and External Reasons'.
-- Kieran Setiya, 'Against Internalism'.
-- Julia Markovits, 'Why be an Internalist about Reasons?'.
-- Sharon Street, 'In Defense of Future Tuesday Indifference: Ideally Coherent Eccentrics and the Contingency of What Matters'.
+- Williams, 'Internal and External Reasons'.
+- Setiya, 'Against Internalism'.
+- Markovits, 'Why Be an Internalist about Reasons?'.
+- Street, 'In Defense of Future Tuesday Indifference: Ideally Coherent Eccentrics and the Contingency of What Matters'.
 
 Further reading:
 
-- Mark Schroeder, Slaves of the Passions (chs. 1 and 6, see also chs. 5 and 11).
-- Bernard Williams, 'Internal reasons and the obscurity of blame'.
-- John McDowell, 'Might there be external reasons?'.
-- David Sobel, 'Subjectivism and Reasons to be Moral'
-- Christine M. Korsgaard, 'Skepticism about Practical Reason'
-- Kate Manne, 'Internalism about reasons: sad but true?'.
+- Schroeder, *Slaves of the Passions* (chs. 1 and 6; see also chs. 5 and 11).
+- Williams, 'Internal Reasons and the Obscurity of Blame'.
+- McDowell, 'Might There Be External Reasons?'.
+- Sobel, 'Subjectivism and Reasons to Be Moral'.
+- Korsgaard, 'Skepticism about Practical Reason'.
+- Manne, 'Internalism about Reasons: Sad but True?'.
 - Smith, 'The Humean Theory of Motivation' and 'The Argument for Internalism: Reply to Miller'.
 
 ## 2 Early modern moral philosophy
@@ -40,7 +40,7 @@ Questions:
 > 1. What grounds the normative authority of morality? Answer with reference to early modern voluntarism and rationalism.
 > 2. Leibniz and Spinoza both disagree with voluntarism. Are their reasons for doing so compatible? Are they right? 
 
-At the moment (2022-2023), Spinoza is not examinable. You may still choose to read him and answer the second question, but should expect to do this on top of the primary readings. 
+Spinoza may not be examinable; check the current course outline. You may still choose to read him and answer the second question, but should expect to do this on top of the primary readings. 
 
 Overview: 
 
@@ -53,14 +53,14 @@ Primary readings about all of the central thinkers can be found in Schneewind's 
 - Benedict de Spinoza, 
 - Gottfried Wilhelm Leibniz, 
 - Samuel Clarke, and
-- Francisco Suarez. 
+- Francisco Suárez. 
 
 Further Reading:
 
 - Spinoza, *Ethics* (especially 1p17 and 4p72). 
 - Darwall, 'Pufendorf on Morality, Sociability, and Moral Powers'. 
 - Haakonssen, 'Early Modern Natural Law Theories'. 
-- Irwin, *The Development of Ethics: Volume 2: From Suarez to Rousseau* (especially chapter 32). 
+- Irwin, *The Development of Ethics: Volume 2: From Suárez to Rousseau* (especially chapter 32). 
 
 ## 3 Helping and harming
 
@@ -81,7 +81,7 @@ Primary reading:
 
 Further reading: 
 
-- Unger, 'Living High and Letting Die: Our illusion of innocence'. 
+- Unger, *Living High and Letting Die: Our Illusion of Innocence*. 
 - Melden, 'Saints and Heroes'. 
 - Herman, 'The Scope of Moral Requirement'. 
 - Cullity, 'The Moral Demands of Affluence'. 
@@ -105,7 +105,7 @@ Primary reading:
 
 Further reading: 
 
-- Dougherty, 'Rational Numbers: A Non-Consequentialist Explanation Of Why You Should Save The Many And Not The Few'. 
+- Dougherty, 'Rational Numbers: A Non-Consequentialist Explanation of Why You Should Save the Many and Not the Few'. 
 - Fried, 'Can Contractualism Save Us from Aggregation?'. 
 - Hirose, 'Saving the Greater Number Without Combining Claims'. 
 - Otsuka, 'Saving Lives, Moral Theory, and the Claims of Individuals'. 
@@ -119,22 +119,22 @@ Question:
 Primary reading: 
 
 - Parfit, 'Contractualism'. 
-- Sen and Williams, 'Contractualism and Utilitarianism'. 
-- Scanlon, 'What We Owe to Each Other'. 
+- Scanlon, 'Contractualism and Utilitarianism'. 
+- Scanlon, *What We Owe to Each Other*. 
 - Ashford, 'The Demandingness of Scanlon’s Contractualism'. 
 
 Further reading: 
 
-- Brand‐Ballard, 'Contractualism and Deontic Restrictions'. 
-- Darwall, 'The Second-person Standpoint: Morality, respect, and accountability'. 
-- Gauthier, 'Morals By Agreement'. 
+- Brand-Ballard, 'Contractualism and Deontic Restrictions'. 
+- Darwall, *The Second-Person Standpoint: Morality, Respect, and Accountability*. 
+- Gauthier, *Morals by Agreement*. 
 - Hampton, 'Feminist Contractarianism'. 
 - Kumar, 'Defending the Moral Moderate: Contractualism and Common Sense'. 
 - Wallace, 'Scanlon’s Contractualism'. 
 
-## 5 Normative powers
+## 4 Normative powers
 
-### 5.1 Consent
+### 4.1 Consent
 
 Questions: 
 
@@ -148,7 +148,7 @@ Primary reading:
 - O'Neill, 'Between Consenting Adults'. 
 - Beauchamp, 'Autonomy and Consent'. 
 - Conly, 'Seduction, Rape, and Coercion'. 
-- Dworkin, 'The Theory and Practice of Autonomy'. 
+- Dworkin, *The Theory and Practice of Autonomy*. 
 
 Further reading: 
 
@@ -159,7 +159,7 @@ Further reading:
 - Wertheimer, 'Consent to Sexual Relations'. 
 - West, 'Sex, Law, and Consent'. 
 
-### 5.2 Promise
+### 4.2 Promise
 
 Questions: 
 
@@ -181,7 +181,7 @@ Further reading:
 - Watson, 'Promises, Reasons, and Normative Powers'. 
 - Southwood, 'Promises Beyond Assurance'. 
 
-## 6 Virtue ethics
+## 5 Virtue ethics
 
 Questions: 
 
@@ -190,16 +190,16 @@ Questions:
 
 Primary reading: 
 
-- Aristotle, *Nicomachean Ethics* (Book 2, chs. 1--7; Book 6, chs. 9--11). 
+- Aristotle, *Nicomachean Ethics* (Book 2, chs. 1–7; Book 6, chs. 9–11). 
 - Alfano, 'Character as Moral Fiction'. 
-- Annas, 'Intelligent Virtue'. 
+- Annas, *Intelligent Virtue*. 
 - Anscombe, 'Modern Moral Philosophy'. 
 - Wolf, 'Moral Psychology and the Unity of the Virtues'. 
 
 Further reading: 
 
 - Alfano (Ed.), *Current Controversies in Virtue Theory*. 
-- Snow, *The Oxford Handbook of Essays on Aristotle's Ethics Virtue*. 
+- Snow, *The Oxford Handbook of Virtue*. 
 - Badhwar, 'The Limited Unity of Virtue'. 
 - Broadie, 'The Problem of Practical Intellect in Aristotle’s Ethics'. 
 - Doris, 'Persons, Situations, and Virtue Ethics'. 
@@ -208,8 +208,8 @@ Further reading:
 - Hursthouse, 'The Central Doctrine of the Mean'. 
 - Kamtekar, 'Situationism and Virtue Ethics on the Content of Our Character'. 
 - McDowell, 'Virtue and Reason'. 
-- Nussbaum, 'Non‐Relative Virtues: An Aristotelian Approach'. 
-- Pakaluk, 'Aristotle's Nicomachean Ethics: An introduction'. 
+- Nussbaum, 'Non-Relative Virtues: An Aristotelian Approach'. 
+- Pakaluk, *Aristotle's Nicomachean Ethics: An Introduction*. 
 - Prinz, 'The Normativity Challenge: Cultural Psychology Provides the Real Threat to Virtue Ethics'. 
 - Railton, 'Two Cheers for Virtue: or, Might Virtue Be Habit Forming?'. 
 - Rorty, *Essays on Aristotle's Ethics*. 

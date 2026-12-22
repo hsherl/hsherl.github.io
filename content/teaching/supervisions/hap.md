@@ -17,16 +17,14 @@ The reading list is suggestive and is ranked by importance. It is not feasible t
 
 Primary readings: 
 
-- Potter, M. 2020. *The Rise of Analytic Philosophy*. Chapters 10, 12 and 13.
-- §§22–24 and §§51–69 from *The Foundations of Arithmetic*. 
-- Kitcher, P. 1979. Frege’s epistemology. Philosophical Review 88: 235–262.
+- Potter, M. (2020). *The Rise of Analytic Philosophy, 1879–1930*. Routledge. Chapters 10, 12 and 13.
+- Frege, G. (1884). *The Foundations of Arithmetic*. §§22–24 and §§51–69.
+- Kitcher, P. (1979). Frege’s Epistemology. *The Philosophical Review*, 88, 235–262.
 
 Secondary readings: 
 
-- Heck, R. 1999. Frege’s theorem: an introduction. Harvard Review of
-Philosophy 7: 56–73. 
-- Heck, R. 1997. The Julius Caesar objection. In Language, Thought, and Logic.
-§§I–III. 
+- Heck, R. (1999). Frege’s Theorem: An Introduction. *Harvard Review of Philosophy*, 7, 56–73.
+- Heck, R. (1997). The Julius Caesar Objection. In R. Heck (Ed.), *Language, Thought, and Logic*. Oxford University Press. §§I–III.
 
 # Essay 2: Frege and Wittgenstein
 
@@ -34,15 +32,15 @@ Philosophy 7: 56–73.
 
 Primary readings: 
 
-- Potter, M. 2020. *The Rise of Analytic Philosophy*. Chapter 16.
-- Frege, G. 1891. Function and concept.
-- Frege, G. 1892. On concept and object.
-- Wittgenstein, L. 1922. *Tractatus Logico-Philosophicus*, §§4.126–4.128
+- Potter, M. (2020). *The Rise of Analytic Philosophy, 1879–1930*. Routledge. Chapter 16.
+- Frege, G. (1891). Function and Concept.
+- Frege, G. (1892). On Concept and Object.
+- Wittgenstein, L. (1922). *Tractatus Logico-Philosophicus*. §§4.126–4.128.
 
 Secondary readings: 
 
-- Parsons, T. 1986. Why Frege should not have said “the concept horse is not a concept”. *History of Philosophy Quarterly* 3: 449–465. [Ignore section IX].
-- Anscombe, G.E.M. 1971. *An Introduction to Wittgenstein’s Tractatus*. Fourth edition. Chapter 7 and the first three paragraphs of chapter 9
+- Parsons, T. (1986). Why Frege Should Not Have Said “The Concept *Horse* Is Not a Concept”. *History of Philosophy Quarterly*, 3, 449–465. Ignore section IX.
+- Anscombe, G. E. M. (1971). *An Introduction to Wittgenstein’s Tractatus* (4th ed.). Chapter 7 and the first three paragraphs of chapter 9.
 
 # Essay 3: Russell and Wittgenstein
 
@@ -50,15 +48,15 @@ Secondary readings:
 
 Primary readings: 
 
-- Potter, M. 2020. *The Rise of Analytic Philosophy*. Chapter 40 and 56 (esp. 'Judgment').
-- Russell, B. 1910. On the nature of truth and falsehood. In Russell’s *Collected Papers*, volume 6.
-- Wittgenstein, L. 1922. *Tractatus Logico-Philosophicus*, §§5.54–5.5423
+- Potter, M. (2020). *The Rise of Analytic Philosophy, 1879–1930*. Routledge. Chapters 40 and 56 (esp. 'Judgment').
+- Russell, B. (1910). On the Nature of Truth and Falsehood. In *The Collected Papers of Bertrand Russell* (Vol. 6).
+- Wittgenstein, L. (1922). *Tractatus Logico-Philosophicus*. §§5.54–5.5423.
 
 Secondary readings: 
 
-- Griffin, N. 1985. Russell’s multiple relation theory of judgment. *Philosophical Studies* 47: 213–247.
-- Hylton, P. The nature of the proposition and the revolt against idealism. In his *Propositions, Functions and Analysis* ([link](https://ebookcentral.proquest.com/lib/CAM/detail.action?pq-origsite=primo&docID=422622)). [Read from page 17, the paragraph starting ‘Thus far I have been...’ until page 24, ‘necessary structure of the (knowable) world.’]
-- Pears, D. 1977. The relation between Wittgenstein’s picture theory of propositions and Russell’s theory of judgment. *Philosophical Review* 86: 177– 196
+- Griffin, N. (1985). Russell’s Multiple Relation Theory of Judgment. *Philosophical Studies*, 47, 213–247.
+- Hylton, P. (2005). The Nature of the Proposition and the Revolt Against Idealism. In *Propositions, Functions, and Analysis*. Oxford University Press. [[Link](https://ebookcentral.proquest.com/lib/CAM/detail.action?pq-origsite=primo&docID=422622)] Read from page 17, the paragraph starting ‘Thus far I have been...’, until page 24, ‘necessary structure of the (knowable) world.’
+- Pears, D. (1977). The Relation Between Wittgenstein’s Picture Theory of Propositions and Russell’s Theory of Judgment. *The Philosophical Review*, 86, 177–196.
 
 # Essay 4: Wittgenstein
 
@@ -66,16 +64,14 @@ Secondary readings:
 
 Primary readings: 
 
-- Potter, M. 2020. *The Rise of Analytic Philosophy*. Chapters 61 and 62.
-- Wittgenstein, L. 1922. *Tractatus Logico-Philosophicus*, §§6.4–7.
-- Wittgenstein, L. A lecture on ethics.
+- Potter, M. (2020). *The Rise of Analytic Philosophy, 1879–1930*. Routledge. Chapters 61 and 62.
+- Wittgenstein, L. (1922). *Tractatus Logico-Philosophicus*. §§6.4–7.
+- Wittgenstein, L. (1965). A Lecture on Ethics. *The Philosophical Review*, 74(1), 3–12.
 
 Secondary readings: 
 
-- McGuinness. 1966. The mysticism of the Tractatus. Philosophical Review 75:
-305–328.
-- Diamond, C. 2000. Ethics, imagination and the method of Wittgenstein's
-Tractatus. In The New Wittgenstein, ed. A. Crary and R. Read.
+- McGuinness, B. (1966). The Mysticism of the *Tractatus*. *The Philosophical Review*, 75, 305–328.
+- Diamond, C. (2000). Ethics, Imagination and the Method of Wittgenstein’s *Tractatus*. In A. Crary & R. Read (Eds.), *The New Wittgenstein*. Routledge.
 
 # Primary materials and exam questions
 
@@ -131,7 +127,7 @@ The primary material is the *Tractatus Logico-Philosophicus* (1922).
 
 ### Primary material
 
-- ‘The foundations of mathematics’(1925)
+- ‘The foundations of mathematics’ (1925)
 - ‘Universals’ (1925)
 - ‘Facts and propositions’ (1927)
 

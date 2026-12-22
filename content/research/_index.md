@@ -8,22 +8,22 @@ Publications:
 
 - Sherling, H. R. (2026). Disease as Integrated Dysfunction. *Philosophy of Science*. [doi:10.1017/psa.2026.10283](https://doi.org/10.1017/psa.2026.10283) [[Preprint]](/papers/sherling-2026-disease-as-integrated-dysfunction.pdf) 
 - Sherling, H. R. (2026). Change in looping effects. *Philosophical Psychology*, 1–18. [doi:10.1080/09515089.2026.2718428](https://doi.org/10.1080/09515089.2026.2718428)
-- Sherling, H. R. (2026). George Ikkos, Thomas Becker (Eds.): Psychiatry after Kraepelin. *Phenomenological Reviews*. [[link](https://reviews.ophen.org/2026/12/02/psychiatry-after-kraepelin-2/)]
+- Sherling, H. R. (2026). George Ikkos, Thomas Becker (Eds.): *Psychiatry after Kraepelin*. *Phenomenological Reviews*. [[Link]](https://reviews.ophen.org/2026/12/02/psychiatry-after-kraepelin-2/)
 - Peters, U., Sherling, H. R., & Chin-Yee, B. (2024). Hasty generalizations and generics in medical research: A systematic review. *PLOS ONE*, 19(7), e0306749. [doi:10.1371/journal.pone.0306749](https://doi.org/10.1371/journal.pone.0306749)
-- Sherling, H. R., & Swinn, E. (2023). Philosophers in Schools: An assessment of the ongoing partnership between The Philosophy Foundation and King’s College London’s Philosophy Department. *Journal of Philosophy in Schools*, 10(2). [doi:10.46707/jps.v10i2.194](https://doi.org/10.46707/jps.v10i2.194)
+- Sherling, H. R., & Swinn, E. (2023). Philosophers in Schools: An assessment of the ongoing partnership between The Philosophy Foundation and King's College London's Philosophy Department. *Journal of Philosophy in Schools*, 10(2). [doi:10.46707/jps.v10i2.194](https://doi.org/10.46707/jps.v10i2.194)
 {.bib}
 
 In progress: 
 
 - 'Health as hospitality' (in preparation). 
 - 'What makes mental disorder mental?' (PhD chapter, manuscript). 
-- 'Taxonomic choice'. (PhD chapter, manuscript). 
-- 'Natural kinds in psychiatry'. (PhD chapter, manuscript). 
+- 'Taxonomic choice' (PhD chapter, manuscript). 
+- 'Natural kinds in psychiatry' (PhD chapter, manuscript). 
 
 In-progress collaborations with [Ben Chin-Yee](https://www.benchinyee.com): 
 
-- 'Making room for trust: Against "explainable AI"'. (Manuscript). 
-- 'Clinical communication: A model for scientific assertion?' (Manuscript). 
+- 'Making room for trust: Against "explainable AI"' (manuscript). 
+- 'Clinical communication: A model for scientific assertion?' (manuscript). 
 
 _Manuscripts available upon request._
 
@@ -49,7 +49,7 @@ Presentations:
 
 *Change in looping effects*
 
-- R&D Forum, Dept. of Psychological Health and Addiction, Vestre Viken Hospital (2025)
+- R&D Forum, Department of Psychological Health and Addiction, Vestre Viken Hospital (2025)
 - Philosophy of Science Association Around the World (2025)
 - Managing Performativity in Science Symposium, Leibniz Universität Hannover (2025)
 - Retreat, Munich Center for Mathematical Philosophy, LMU Munich (2024)
@@ -71,4 +71,4 @@ Presentations:
 
 - Values in Science Group, University of Cambridge (2024)
 - Stockholm Graduate Workshop, Stockholms universitet (2023)
-- Annual Workshop in Philosophy of Science, Universitetet i Bergen (2023)
+- Annual Workshop in Philosophy of Science, University of Bergen (2023)

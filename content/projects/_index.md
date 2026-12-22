@@ -1,5 +1,5 @@
 ---
-title: "Research"
+title: "Projects"
 date: "2023-10-08"
 layout: "post"
 ---
@@ -13,7 +13,7 @@ Societies and reading groups
     - Speakers (commentators): Rivkah Hatchwell & David Papineau, KCL (Cristian Larroulet-Philippi, Cambridge); Harriet Fagerberg, LSE (Pablo Hubacher-Haerle, Cambridge); Hamed Tabatabaei Ghomi, KCL (Alexander Bird, Cambridge); Miriam Solomon, Cambridge (Gareth Owen, KCL)
     - Succeeded by the Ox-Cam-Lon Philosophy of Medicine Society (2025–)
 - Psychiatry and Human Nature Reading Group & Book Symposium (Cambridge, 2025)
-    - With Johanna Stüger-Silva
+    - With Johanna Silva-Stüger
 - Secretary, Moral Sciences Club (Cambridge, 2023–24)
     - With Alice Roberts and Sam Cole
 - The Genealogical Methods Reading Group (Cambridge, 2022–23)

@@ -16,14 +16,14 @@ Question:
 
 Primary reading: 
 
-- Millikan, 'In defense of proper functions'
-- Neander, 'Functions as Selected Effects: The Conceptual Analyst's Defense'
-- Godfrey-Smith, 'A modern history theory of functions'
-- Garson, 'Function and Teleology'
+- Millikan, 'In Defense of Proper Functions'.
+- Neander, 'Functions as Selected Effects: The Conceptual Analyst's Defense'.
+- Godfrey-Smith, 'A Modern History Theory of Functions'.
+- Garson, 'Function and Teleology'.
 
 Secondary reading: 
 
-- Garson, *What Biological Functions Are And Why They Matter*
+- Garson, *What Biological Functions Are and Why They Matter*.
 
 # 2 Psychiatry
 
@@ -31,16 +31,16 @@ Secondary reading:
 
 Primary reading: 
 
-- Hacking, I. (1999). *The Social Construction of What?*. Harvard University Press. Chapter 1 ('Why ask what?') and 4 ('Madness: Biological or Constructed?')
+- Hacking, I. (1999). *The Social Construction of What?* Harvard University Press. Chapters 1 ('Why Ask What?') and 4 ('Madness: Biological or Constructed?').
 
 
 Secondary reading: 
 
-- Nadelhoffer, T., & Sinnott‐Armstrong, W. (2012). Neurolaw and neuroprediction: Potential promises and perils. *Philosophy Compass*, 7(9), 631-642.
-- Pickard, H. (2015). Psychopathology and the ability to do otherwise. *Philosophy and Phenomenological Research*, 90(1), 135-163. Chicago. 
-- Kingma, E. (2012). Health and disease: Social constructivism as a combination of naturalism and normativism. In *Health, Illness and Disease: Philosophical Essays*, eds. Carel H. Cooper R., 37–56. Durham, UK: Acumen Publishing. 
-- Cooper, R. (2013). What’s Special About Mental Health and Disorder? In *Arguing About Human Nature*, eds. E. Machery and S. Downes. New York: Routledge, pp. 487--500. 
-- Murphy, D. (2010). Explanation in psychiatry. *Philosophy Compass*, 5(7), 602-610. Chicago. 
+- Nadelhoffer, T., & Sinnott-Armstrong, W. (2012). Neurolaw and Neuroprediction: Potential Promises and Perils. *Philosophy Compass*, 7(9), 631–642.
+- Pickard, H. (2015). Psychopathology and the Ability to Do Otherwise. *Philosophy and Phenomenological Research*, 90(1), 135–163.
+- Kingma, E. (2012). Health and Disease: Social Constructivism as a Combination of Naturalism and Normativism. In H. Carel & R. Cooper (Eds.), *Health, Illness and Disease: Philosophical Essays* (pp. 37–56). Acumen.
+- Cooper, R. (2013). What’s Special About Mental Health and Disorder? In E. Machery & S. Downes (Eds.), *Arguing About Human Nature* (pp. 487–500). Routledge.
+- Murphy, D. (2010). Explanation in Psychiatry. *Philosophy Compass*, 5(7), 602–610.
 
 <!-- The remainder of this page is under construction. The section headings indicate possible contents.  -->
 
@@ -64,16 +64,16 @@ Secondary reading:
 
 Primary reading: 
 
-- Dainton, *Time and Space* (Chs. 10--12)
-- Dasgupta, 'Substantivalism vs Relationalism About Space in Classical Physics'
-- Earman, *World Enough and Space-time: Absolute versus Relational Theories of Space and Time* (Chs. 1 & 3)
+- Dainton, *Time and Space* (Chs. 10–12).
+- Dasgupta, 'Substantivalism vs Relationalism About Space in Classical Physics'.
+- Earman, *World Enough and Space-Time: Absolute versus Relational Theories of Space and Time* (Chs. 1 & 3).
 
 Secondary reading: 
 
-- Maudlin, *Philosophy of Physics: Space and Time* (Chs. 2--3)
-- Batterman, 'Substantivalist and Relationalist Approaches to Spacetime' ($\S$1--6)
-- Weatherall, 'Classical Spacetime Structure'
-- Friedman, 'Special Relativity'
+- Maudlin, *Philosophy of Physics: Space and Time* (Chs. 2–3).
+- Batterman, 'Substantivalist and Relationalist Approaches to Spacetime' (§§1–6).
+- Weatherall, 'Classical Spacetime Structure'.
+- Friedman, 'Special Relativity'.
 
 ### 3.1.2 Conventionalism
 
@@ -81,14 +81,14 @@ Secondary reading:
 
 Primary reading: 
 
-- Dainton, 'Curved Space'
-- Nerlich, *The Shape of Space* (Chs. 6 & 7)
-- Ivanova, 'Conventionalism, Structuralism and Neo-Kantianism in Poincaré's Philosophy of Science'
+- Dainton, 'Curved Space'.
+- Nerlich, *The Shape of Space* (Chs. 6 & 7).
+- Ivanova, 'Conventionalism, Structuralism and Neo-Kantianism in Poincaré's Philosophy of Science'.
 
 Secondary reading: 
 
-- Sklar, *Space, Time, and Spacetime* (Ch. 2)
-- Reichenbach, *The Philosophy of Space and Time* ($\S$1--8)
-- Ben-Menahem, 'Relativity: From "Experience and Geometry" to "Geometry and Experience"'
-- Nagel, *The Structure of Science: Problems in the Logic of Scientific Explanation* (Chs. 8 & 9)
-- Friedman, 'Conventionalism'
+- Sklar, *Space, Time, and Spacetime* (Ch. 2).
+- Reichenbach, *The Philosophy of Space and Time* (§§1–8).
+- Ben-Menahem, 'Relativity: From "Experience and Geometry" to "Geometry and Experience"'.
+- Nagel, *The Structure of Science: Problems in the Logic of Scientific Explanation* (Chs. 8 & 9).
+- Friedman, 'Conventionalism'.
