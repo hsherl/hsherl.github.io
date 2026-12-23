@@ -1,15 +1,19 @@
 baseurl = "https://hsherl.github.io/"
 publishDir = "docs"
-languageCode = "en-gb"
+locale = "en-gb"
 title = "Henrik Røed Sherling"
 theme = "hsherl"
-googleAnalytics = ""
-disqusShortname = ""
 ignoreFiles = ["\\.Rmd$", "\\.Rmarkdown$", "_cache$", "\\.knit\\.md$", "\\.utf8\\.md$"]
 
 # allows {.class} on the line after a markdown block (e.g. {.bib} on lists)
 [markup.goldmark.parser.attribute]
     block = true
+
+# keep links exactly as written in the markdown (newer Hugo rewrites them)
+[markup.goldmark.renderHooks.link]
+    useEmbedded = "never"
+[markup.goldmark.renderHooks.image]
+    useEmbedded = "never"
 
 [permalinks]
     post = "/:year/:month/:day/:slug/"

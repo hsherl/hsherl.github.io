@@ -1,177 +1,108 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Henrik Røed Sherling</title>
-    <link>https://hsherl.github.io/</link>
-    <description>Recent content on Henrik Røed Sherling</description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>en-gb</language>
-    <lastBuildDate>Sun, 08 Oct 2023 00:00:00 +0000</lastBuildDate><atom:link href="https://hsherl.github.io/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Part IB Knowledge, Language, and World</title>
-      <link>https://hsherl.github.io/teaching/supervisions/klw/</link>
-      <pubDate>Sun, 08 Oct 2023 00:00:00 +0000</pubDate>
-      
-      <guid>https://hsherl.github.io/teaching/supervisions/klw/</guid>
-      <description>Links: all supervision subjects; supervision instructions.
-Here are the topics, questions, and reading lists for the Part IB Knowledge, Language, and World supervisions in the Philosophy Tripos at Cambridge. Students must choose just one question per week when more than one is listed.
-1 Modality Questions:
-What would it mean for modality to be a fiction? &amp;lsquo;When I say that Hillary Clinton might have won, I mean that she might have won, not that someone like her might have won.</description>
-    </item>
-    
-    <item>
-      <title>Part IB Epistemology and Metaphysics of Science</title>
-      <link>https://hsherl.github.io/teaching/seminars/ems/</link>
-      <pubDate>Fri, 16 Dec 2022 00:00:00 +0000</pubDate>
-      
-      <guid>https://hsherl.github.io/teaching/seminars/ems/</guid>
-      <description>Back to all seminars.
-Part IB Epistemology and Metaphysics of Science Laws of Nature
-Week 2: Causation
-Hume, D. (1902). An Enquiry Concerning Human Understanding. Project Gutenberg. Section VII. Week 3: Laws
-Bird, A. (2007). Nature’s Metaphysics: Laws and Properties. Oxford University Press. Chapters 1 and 9. Reductionism
-Week 4: Nagelian Reduction
-Dizadji-Bahmani, F., Frigg, R., &amp;amp; Hartmann, S. (2010). Who’s Afraid of Nagelian Reduction? Erkenntnis, 73(3), 393–412. Pragmatism
-Week 5: Peirce</description>
-    </item>
-    
-    <item>
-      <title>Part IB Ethics</title>
-      <link>https://hsherl.github.io/teaching/seminars/ethics/</link>
-      <pubDate>Fri, 16 Dec 2022 00:00:00 +0000</pubDate>
-      
-      <guid>https://hsherl.github.io/teaching/seminars/ethics/</guid>
-      <description>Back to all seminars.
-Part IB Ethics Virtue Ethics
-Week 2: Nicomachean Ethics
-Aristotle. (2009). Nicomachean Ethics (W. D. Ross, Trans.; L. Brown, Ed.). Oxford University Press. Books 2 (Chapters 1–7) and 6 (Chapters 9–11). Early Modern Moral Philosophy
-Weeks 3 &amp;amp; 4: Rationalism and Sentimentalism
-Gill, M. (2007). Moral Rationalism vs. Moral Sentimentalism: Is Morality More Like Math or Beauty? Philosophy Compass, 2(1), 16–30. Week 3: Rationalism
-Schneewind, J. B.</description>
-    </item>
-    
-    <item>
-      <title>Part IB History of Analytic Philosophy</title>
-      <link>https://hsherl.github.io/teaching/seminars/hap/</link>
-      <pubDate>Fri, 16 Dec 2022 00:00:00 +0000</pubDate>
-      
-      <guid>https://hsherl.github.io/teaching/seminars/hap/</guid>
-      <description>Back to all seminars.
-Part IB History of Analytic Philosophy Frege
-Week 2:
-Frege, G. (1948). Sense and Reference. The Philosophical Review, 57(3), 209–230. [JSTOR] Week 3:
-Frege, G. (1956). The Thought: A Logical Inquiry. Mind, 65(259), 289–311. [JSTOR] Russell
-Week 4:
-Russell, B. (1910). Knowledge by Acquaintance and Knowledge by Description. Proceedings of the Aristotelian Society, 11, 108–128. [JSTOR] Ramsey
-Week 5:
-Ramsey, F. P. (1927). Symposium: Facts and Propositions.</description>
-    </item>
-    
-    <item>
-      <title>Part IA Set texts</title>
-      <link>https://hsherl.github.io/teaching/supervisions/set-texts/</link>
-      <pubDate>Tue, 18 Oct 2022 00:00:00 +0000</pubDate>
-      
-      <guid>https://hsherl.github.io/teaching/supervisions/set-texts/</guid>
-      <description>Links: all supervision subjects; supervision instructions.
-Here are the topics, questions, and reading lists for the Part IA Set texts supervisions in the Philosophy Tripos at Cambridge. Students must choose just one question per week when more than one is listed. Since there are three thinkers for the four weeks, students must choose two questions from one of them.
-The extended reading list with secondary readings can for the moment be found on Moodle.</description>
-    </item>
-    
-    <item>
-      <title>Part IB Ethics</title>
-      <link>https://hsherl.github.io/teaching/supervisions/ethics/</link>
-      <pubDate>Tue, 18 Oct 2022 00:00:00 +0000</pubDate>
-      
-      <guid>https://hsherl.github.io/teaching/supervisions/ethics/</guid>
-      <description>Links: all supervision subjects; supervision instructions.
-Here are the topics, questions, and reading lists for the Part IB Ethics supervisions in the Philosophy Tripos at Cambridge. Students must choose just one question when more than one is listed. Only four topics will be covered.
-1 Practical reason Questions:
-‘If people’s reasons for action depend on their desires, then people without at least some desire to be good have no reason to be good.</description>
-    </item>
-    
-    <item>
-      <title>Part IB History of Analytic Philosophy</title>
-      <link>https://hsherl.github.io/teaching/supervisions/hap/</link>
-      <pubDate>Tue, 18 Oct 2022 00:00:00 +0000</pubDate>
-      
-      <guid>https://hsherl.github.io/teaching/supervisions/hap/</guid>
-      <description>Links: all supervision subjects; supervision instructions.
-Here are the topics, questions, and reading lists for the Part IB History of Analytic Philosophy supervisions in the Philosophy Tripos at Cambridge.
-The reading list is suggestive and is ranked by importance. It is not feasible to do all the readings every week. However, it should be possible to do all the primary readings every week. Try to read the secondary readings as well for at least one week.</description>
-    </item>
-    
-    <item>
-      <title>Part II Ethics</title>
-      <link>https://hsherl.github.io/teaching/supervisions/iiethics/</link>
-      <pubDate>Tue, 18 Oct 2022 00:00:00 +0000</pubDate>
-      
-      <guid>https://hsherl.github.io/teaching/supervisions/iiethics/</guid>
-      <description>Links: all supervision subjects; supervision instructions.
-Here are the topics, questions, and reading lists for the Part II Ethics supervisions in the Philosophy Tripos at Cambridge. Students must choose just one question when more than one is listed. Only four topics will be covered.
-1 The moral circle 1.1 Animal ethics Do non-human animals have ends? What, if anything, follows from our answer to this question? EITHER (a): May we eat our fellow creatures?</description>
-    </item>
-    
-    <item>
-      <title>Part II European Philosophy after Kant</title>
-      <link>https://hsherl.github.io/teaching/supervisions/epk/</link>
-      <pubDate>Tue, 18 Oct 2022 00:00:00 +0000</pubDate>
-      
-      <guid>https://hsherl.github.io/teaching/supervisions/epk/</guid>
-      <description>Links: all supervision subjects; supervision instructions.
-Here are the topics, questions, and reading lists for the Part II European Philosophy after Kant supervisions in the Philosophy Tripos at Cambridge. Students must choose just one question per week when more than one is listed. Since there are three thinkers for the four weeks, students must choose two questions from one of them.
-The reading lists for Hegel and Nietzsche are available on Moodle.</description>
-    </item>
-    
-    <item>
-      <title>Part II Philosophy of Mind</title>
-      <link>https://hsherl.github.io/teaching/supervisions/pom/</link>
-      <pubDate>Tue, 18 Oct 2022 00:00:00 +0000</pubDate>
-      
-      <guid>https://hsherl.github.io/teaching/supervisions/pom/</guid>
-      <description>Links: all supervision subjects; supervision instructions.
-Here are the topics, questions, and reading lists for the Part II Philosophy of Mind supervisions in the Philosophy Tripos at Cambridge. Students must choose just one question when more than one is listed. Only four topics will be covered.
-1 Intentionality Question:
-&amp;lsquo;Thermostats really have beliefs and desires.&amp;rsquo; Discuss.
-Required reading:
-Dennett, &amp;lsquo;Intentional systems&amp;rsquo;. Searle, &amp;lsquo;Minds, Brains, and Programs&amp;rsquo;. Haugeland, &amp;lsquo;Understanding: Dennett and Searle&amp;rsquo;.</description>
-    </item>
-    
-    <item>
-      <title>Part II Wittgenstein and His Successors</title>
-      <link>https://hsherl.github.io/teaching/supervisions/wah/</link>
-      <pubDate>Tue, 18 Oct 2022 00:00:00 +0000</pubDate>
-      
-      <guid>https://hsherl.github.io/teaching/supervisions/wah/</guid>
-      <description>Links: all supervision subjects; supervision instructions.
-Here are the topics, questions, and reading lists for the Part II Wittgenstein and His Successors supervisions in the Philosophy Tripos at Cambridge. Students must choose one question per week, each on a new topic (four in total, except for semester students), with at least one topic from each philosopher.
-This is only meant as a very introductory overview.
-1 Austin ‘But if we are prepared to admit that there may be… some cases in which “delusive and veridical perceptions” really are indistinguishable, does this admission require us to drag in, or even let in sense-data?</description>
-    </item>
-    
-    <item>
-      <title>Philosophy of Economics</title>
-      <link>https://hsherl.github.io/teaching/supervisions/poe/</link>
-      <pubDate>Tue, 18 Oct 2022 00:00:00 +0000</pubDate>
-      
-      <guid>https://hsherl.github.io/teaching/supervisions/poe/</guid>
-      <description>Links: all supervision subjects; supervision instructions.
-This paper is with HPS. As such, there is a standardised supervision guide for all students, which can be found either by asking your supervisor or by consulting Moodle.</description>
-    </item>
-    
-    <item>
-      <title>Philosophy of Science</title>
-      <link>https://hsherl.github.io/teaching/supervisions/pos/</link>
-      <pubDate>Tue, 18 Oct 2022 00:00:00 +0000</pubDate>
-      
-      <guid>https://hsherl.github.io/teaching/supervisions/pos/</guid>
-      <description>Links: all supervision subjects; supervision instructions.
-Here are the topics, questions, and reading lists for the Part II Philosophy of Science supervisions in the Philosophy Tripos at Cambridge. Students must choose just one question when more than one is listed. Only four topics will be covered.
-1 Biology Question:
-How, if at all, can stating the function of a feature of an organism explain that feature?
-Primary reading:
-Millikan, &amp;lsquo;In Defense of Proper Functions&amp;rsquo;.</description>
-    </item>
-    
-  </channel>
+	<channel>
+		<title>Henrik Røed Sherling</title>
+		<link>https://hsherl.github.io/</link>
+		<description>Recent content on Henrik Røed Sherling</description>
+		<generator>Hugo</generator>
+		<language>en-gb</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 08 Oct 2023 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://hsherl.github.io/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Part IB Knowledge, Language, and World</title>
+				<link>https://hsherl.github.io/teaching/supervisions/klw/</link>
+				<pubDate>Sun, 08 Oct 2023 00:00:00 +0000</pubDate>
+				<guid>https://hsherl.github.io/teaching/supervisions/klw/</guid>
+				<description>&lt;p&gt;Links: &lt;a href=&#34;https://hsherl.github.io/teaching&#34;&gt;all supervision subjects&lt;/a&gt;;  &lt;a href=&#34;https://hsherl.github.io/teaching/supervisions/&#34;&gt;supervision instructions&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Here are the topics, questions, and reading lists for the Part IB Knowledge, Language, and World supervisions in the Philosophy Tripos at Cambridge. Students must choose just one question per week when more than one is listed.&lt;/p&gt;&#xA;&lt;h2 id=&#34;1-modality&#34;&gt;1 Modality&lt;/h2&gt;&#xA;&lt;p&gt;Questions:&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;What would it mean for modality to be a fiction?&lt;/li&gt;&#xA;&lt;li&gt;&amp;lsquo;When I say that Hillary Clinton might have won, I mean that &lt;em&gt;she&lt;/em&gt; might have won, not that someone like her might have won. Therefore, Lewis&amp;rsquo;s modal realism is false.&amp;rsquo; Is this a good argument?&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;p&gt;Primary reading:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Part IB Epistemology and Metaphysics of Science</title>
+				<link>https://hsherl.github.io/teaching/seminars/ems/</link>
+				<pubDate>Fri, 16 Dec 2022 00:00:00 +0000</pubDate>
+				<guid>https://hsherl.github.io/teaching/seminars/ems/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;../&#34;&gt;Back to all seminars&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;h1 id=&#34;part-ib-epistemology-and-metaphysics-of-science&#34;&gt;Part IB Epistemology and Metaphysics of Science&lt;/h1&gt;&#xA;&lt;p&gt;&lt;strong&gt;Laws of Nature&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;Week 2: Causation&lt;/em&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Hume, D. (1902). &lt;em&gt;An Enquiry Concerning Human Understanding&lt;/em&gt;. Project Gutenberg. Section VII.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;em&gt;Week 3: Laws&lt;/em&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Bird, A. (2007). &lt;em&gt;Nature’s Metaphysics: Laws and Properties&lt;/em&gt;. Oxford University Press. Chapters 1 and 9.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;strong&gt;Reductionism&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;Week 4: Nagelian Reduction&lt;/em&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Dizadji-Bahmani, F., Frigg, R., &amp;amp; Hartmann, S. (2010). Who’s Afraid of Nagelian Reduction? &lt;em&gt;Erkenntnis&lt;/em&gt;, 73(3), 393–412.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;strong&gt;Pragmatism&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;Week 5: Peirce&lt;/em&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Part IB Ethics</title>
+				<link>https://hsherl.github.io/teaching/seminars/ethics/</link>
+				<pubDate>Fri, 16 Dec 2022 00:00:00 +0000</pubDate>
+				<guid>https://hsherl.github.io/teaching/seminars/ethics/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;../&#34;&gt;Back to all seminars&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;h1 id=&#34;part-ib-ethics&#34;&gt;Part IB Ethics&lt;/h1&gt;&#xA;&lt;p&gt;&lt;strong&gt;Virtue Ethics&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;Week 2: Nicomachean Ethics&lt;/em&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Aristotle. (2009). &lt;em&gt;Nicomachean Ethics&lt;/em&gt; (W. D. Ross, Trans.; L. Brown, Ed.). Oxford University Press. Books 2 (Chapters 1–7) and 6 (Chapters 9–11).&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;strong&gt;Early Modern Moral Philosophy&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;Weeks 3 &amp;amp; 4: Rationalism and Sentimentalism&lt;/em&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Gill, M. (2007). Moral Rationalism vs. Moral Sentimentalism: Is Morality More Like Math or Beauty? &lt;em&gt;Philosophy Compass&lt;/em&gt;, 2(1), 16–30.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;em&gt;Week 3: Rationalism&lt;/em&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Schneewind, J. B. (2003). &lt;em&gt;Moral Philosophy from Montaigne to Kant&lt;/em&gt;. Cambridge University Press. Chapter on Gottfried Wilhelm Leibniz.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;em&gt;Week 4: Sentimentalism&lt;/em&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Part IB History of Analytic Philosophy</title>
+				<link>https://hsherl.github.io/teaching/seminars/hap/</link>
+				<pubDate>Fri, 16 Dec 2022 00:00:00 +0000</pubDate>
+				<guid>https://hsherl.github.io/teaching/seminars/hap/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;../&#34;&gt;Back to all seminars&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;h1 id=&#34;part-ib-history-of-analytic-philosophy&#34;&gt;Part IB History of Analytic Philosophy&lt;/h1&gt;&#xA;&lt;p&gt;&lt;strong&gt;Frege&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;Week 2&lt;/em&gt;:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Frege, G. (1948). Sense and Reference. &lt;em&gt;The Philosophical Review&lt;/em&gt;, 57(3), 209–230. [&lt;a href=&#34;https://www.jstor.org/stable/2181485&#34;&gt;JSTOR&lt;/a&gt;]&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;em&gt;Week 3&lt;/em&gt;:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Frege, G. (1956). The Thought: A Logical Inquiry. &lt;em&gt;Mind&lt;/em&gt;, 65(259), 289–311. [&lt;a href=&#34;https://www.jstor.org/stable/2251513&#34;&gt;JSTOR&lt;/a&gt;]&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;strong&gt;Russell&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;Week 4&lt;/em&gt;:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Russell, B. (1910). Knowledge by Acquaintance and Knowledge by Description. &lt;em&gt;Proceedings of the Aristotelian Society&lt;/em&gt;, 11, 108–128. [&lt;a href=&#34;https://www.jstor.org/stable/4543805&#34;&gt;JSTOR&lt;/a&gt;]&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;strong&gt;Ramsey&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;Week 5&lt;/em&gt;:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Ramsey, F. P. (1927). Symposium: Facts and Propositions. &lt;em&gt;Proceedings of the Aristotelian Society, Supplementary Volumes&lt;/em&gt;, 7, 153–206. [&lt;a href=&#34;https://www.jstor.org/stable/4106403&#34;&gt;JSTOR&lt;/a&gt;]&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;strong&gt;Wittgenstein&lt;/strong&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Part IA Set texts</title>
+				<link>https://hsherl.github.io/teaching/supervisions/set-texts/</link>
+				<pubDate>Tue, 18 Oct 2022 00:00:00 +0000</pubDate>
+				<guid>https://hsherl.github.io/teaching/supervisions/set-texts/</guid>
+				<description>&lt;p&gt;Links: &lt;a href=&#34;https://hsherl.github.io/teaching&#34;&gt;all supervision subjects&lt;/a&gt;;  &lt;a href=&#34;https://hsherl.github.io/teaching/supervisions/&#34;&gt;supervision instructions&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Here are the topics, questions, and reading lists for the Part IA Set texts supervisions in the Philosophy Tripos at Cambridge. Students must choose just one question per week when more than one is listed. Since there are three thinkers for the four weeks, students must choose two questions from one of them.&lt;/p&gt;&#xA;&lt;p&gt;The extended reading list with secondary readings can for the moment be found on Moodle.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Part IB Ethics</title>
+				<link>https://hsherl.github.io/teaching/supervisions/ethics/</link>
+				<pubDate>Tue, 18 Oct 2022 00:00:00 +0000</pubDate>
+				<guid>https://hsherl.github.io/teaching/supervisions/ethics/</guid>
+				<description>&lt;p&gt;Links: &lt;a href=&#34;https://hsherl.github.io/teaching&#34;&gt;all supervision subjects&lt;/a&gt;;  &lt;a href=&#34;https://hsherl.github.io/teaching/supervisions/&#34;&gt;supervision instructions&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Here are the topics, questions, and reading lists for the Part IB Ethics supervisions in the Philosophy Tripos at Cambridge. Students must choose just one question when more than one is listed. Only four topics will be covered.&lt;/p&gt;&#xA;&lt;h2 id=&#34;1-practical-reason&#34;&gt;1 Practical reason&lt;/h2&gt;&#xA;&lt;p&gt;Questions:&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;‘If people’s reasons for action depend on their desires, then people without at least some desire to be good have no reason to be good. So, people’s reasons for action don’t depend on their desires.’ Is this a good argument?&lt;/li&gt;&#xA;&lt;li&gt;‘You are obligated to $\varphi$ only if you have reason to $\varphi$. You have reason to $\varphi$ only if you are motivated to $\varphi$. You are not motivated to $\varphi$; therefore, you are not obligated to $\varphi$.’ Discuss.&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;p&gt;Primary reading:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Part IB History of Analytic Philosophy</title>
+				<link>https://hsherl.github.io/teaching/supervisions/hap/</link>
+				<pubDate>Tue, 18 Oct 2022 00:00:00 +0000</pubDate>
+				<guid>https://hsherl.github.io/teaching/supervisions/hap/</guid>
+				<description>&lt;p&gt;Links: &lt;a href=&#34;https://hsherl.github.io/teaching&#34;&gt;all supervision subjects&lt;/a&gt;;  &lt;a href=&#34;https://hsherl.github.io/teaching/supervisions/&#34;&gt;supervision instructions&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Here are the topics, questions, and reading lists for the Part IB History of Analytic Philosophy supervisions in the Philosophy Tripos at Cambridge.&lt;/p&gt;&#xA;&lt;p&gt;The reading list is suggestive and is ranked by importance. It is not feasible to do all the readings every week. However, it should be possible to do all the primary readings every week. Try to read the secondary readings as well for at least one week. Below the essay questions is a more extensive list of common exam questions and the primary material which will be examined.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Part II Ethics</title>
+				<link>https://hsherl.github.io/teaching/supervisions/iiethics/</link>
+				<pubDate>Tue, 18 Oct 2022 00:00:00 +0000</pubDate>
+				<guid>https://hsherl.github.io/teaching/supervisions/iiethics/</guid>
+				<description>&lt;p&gt;Links: &lt;a href=&#34;https://hsherl.github.io/teaching&#34;&gt;all supervision subjects&lt;/a&gt;;  &lt;a href=&#34;https://hsherl.github.io/teaching/supervisions/&#34;&gt;supervision instructions&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Here are the topics, questions, and reading lists for the Part II Ethics supervisions in the Philosophy Tripos at Cambridge. Students must choose just one question when more than one is listed. Only four topics will be covered.&lt;/p&gt;&#xA;&lt;h2 id=&#34;1-the-moral-circle&#34;&gt;1 The moral circle&lt;/h2&gt;&#xA;&lt;h3 id=&#34;11-animal-ethics&#34;&gt;1.1 Animal ethics&lt;/h3&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;Do non-human animals have ends? What, if anything, follows from our answer to this question?&lt;/li&gt;&#xA;&lt;li&gt;EITHER (a): May we eat our fellow creatures? OR (b): Are dogs trustworthy?&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Korsgaard, C. M. (2018). &lt;em&gt;Fellow Creatures: Our Obligations to the Other Animals&lt;/em&gt;. Oxford University Press.&lt;/li&gt;&#xA;&lt;li&gt;Nussbaum, M. C. (2023). &lt;em&gt;Justice for Animals: Our Collective Responsibility&lt;/em&gt;. Simon &amp;amp; Schuster.&lt;/li&gt;&#xA;&lt;li&gt;Crary, A. (2016). &lt;em&gt;Inside Ethics: On the Demands of Moral Thought&lt;/em&gt;. Harvard University Press.&lt;/li&gt;&#xA;&lt;li&gt;Singer, P. (2001). &lt;em&gt;Animal Liberation&lt;/em&gt;. Ecco Press.&lt;/li&gt;&#xA;&lt;li&gt;Diamond, C. (1978). Eating Meat and Eating People. &lt;em&gt;Philosophy&lt;/em&gt;, 53(206), 465–479.&lt;/li&gt;&#xA;&lt;li&gt;Regan, T. (2004). &lt;em&gt;The Case for Animal Rights&lt;/em&gt;. University of California Press.&lt;/li&gt;&#xA;&lt;li&gt;Singer, P. (1989). All Animals Are Equal. In T. Regan &amp;amp; P. Singer (Eds.), &lt;em&gt;Animal Rights and Human Obligations&lt;/em&gt; (2nd ed.). Prentice-Hall.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;2-kant-and-kantian-ethics&#34;&gt;2 Kant and Kantian Ethics&lt;/h2&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;‘It is impossible to think of anything at all in the world [&amp;hellip;] that could be taken to be good without limitation, except a good will’. Discuss.&lt;/li&gt;&#xA;&lt;li&gt;To have moral worth, an action must be done ‘not from inclination, but from duty’. Is this true?&lt;/li&gt;&#xA;&lt;li&gt;‘You can tell that the Categorical Imperative is false by looking at the specific moral duties that Kant deduces from it.’ Discuss.&lt;/li&gt;&#xA;&lt;li&gt;Are Kant’s formulations of the Categorical Imperative equivalent?&lt;/li&gt;&#xA;&lt;li&gt;‘A free will and a will under moral laws are one and the same’. Discuss.&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Kant, I. (2012). &lt;em&gt;Groundwork of the Metaphysics of Morals&lt;/em&gt; (Rev. ed.; M. Gregor &amp;amp; J. Timmermann, Trans. &amp;amp; Eds.). Cambridge University Press.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;21-introductions&#34;&gt;2.1 Introductions&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Allison, H. E. (2011). &lt;em&gt;Kant’s Groundwork for the Metaphysics of Morals: A Commentary&lt;/em&gt;. Oxford University Press.&lt;/li&gt;&#xA;&lt;li&gt;Guyer, P. (2000). The Strategy of Kant’s Groundwork. In &lt;em&gt;Kant on Freedom, Law and Happiness&lt;/em&gt; (pp. 201–231). Cambridge University Press.&lt;/li&gt;&#xA;&lt;li&gt;Timmermann, J. (2007). &lt;em&gt;Kant’s Groundwork of the Metaphysics of Morals: A Commentary&lt;/em&gt;. Cambridge University Press.&lt;/li&gt;&#xA;&lt;li&gt;Velleman, J. D. (2006). A Brief Introduction to Kantian Ethics. In &lt;em&gt;Self to Self: Selected Essays&lt;/em&gt; (pp. 16–44). Cambridge University Press.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;22-duty-and-motive&#34;&gt;2.2 Duty and motive&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Kant, I. (2012). &lt;em&gt;Groundwork of the Metaphysics of Morals&lt;/em&gt; (Rev. ed.; M. Gregor &amp;amp; J. Timmermann, Trans. &amp;amp; Eds.). Cambridge University Press. &lt;strong&gt;Section I&lt;/strong&gt;.&lt;/li&gt;&#xA;&lt;li&gt;Baron, M. (1999). Kant on Acting From Duty. In &lt;em&gt;Kantian Ethics Almost Without Apology&lt;/em&gt; (pp. 146–187). Cornell University Press.&lt;/li&gt;&#xA;&lt;li&gt;Korsgaard, C. M. (1996). Kant’s Analysis of Obligation: The Argument of Groundwork I. In &lt;em&gt;Creating the Kingdom of Ends&lt;/em&gt; (pp. 43–76). Cambridge University Press.&lt;/li&gt;&#xA;&lt;li&gt;Langton, R. (1992). Duty and Desolation. &lt;em&gt;Philosophy&lt;/em&gt;, 67(262), 481–505.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;23-morality-and-freedom&#34;&gt;2.3 Morality and freedom&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Kant, I. (2012). &lt;em&gt;Groundwork of the Metaphysics of Morals&lt;/em&gt; (Rev. ed.; M. Gregor &amp;amp; J. Timmermann, Trans. &amp;amp; Eds.). Cambridge University Press. &lt;strong&gt;Section III&lt;/strong&gt;.&lt;/li&gt;&#xA;&lt;li&gt;Allison, H. E. (1990). The Deduction in Groundwork III. In &lt;em&gt;Kant’s Theory of Freedom&lt;/em&gt;. Cambridge University Press.&lt;/li&gt;&#xA;&lt;li&gt;Korsgaard, C. M. (1996). Morality as Freedom. In &lt;em&gt;Creating the Kingdom of Ends&lt;/em&gt; (pp. 159–187). Cambridge University Press.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;24-conditioned-and-unconditioned-value&#34;&gt;2.4 Conditioned and unconditioned value&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Korsgaard, C. M. (1996). Two Distinctions in Goodness. In &lt;em&gt;Creating the Kingdom of Ends&lt;/em&gt; (pp. 249–274). Cambridge University Press.&lt;/li&gt;&#xA;&lt;li&gt;Langton, R. (2007). Objective and Unconditioned Value. &lt;em&gt;The Philosophical Review&lt;/em&gt;, 116(2), 157–185.&lt;/li&gt;&#xA;&lt;li&gt;Wood, A. W. (2006). The Formula of Humanity as End in Itself. In &lt;em&gt;Kant’s Ethical Thought&lt;/em&gt;. Cambridge University Press.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;25-the-categorical-imperative&#34;&gt;2.5 The categorical imperative&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Kant, I. (2012). &lt;em&gt;Groundwork of the Metaphysics of Morals&lt;/em&gt; (Rev. ed.; M. Gregor &amp;amp; J. Timmermann, Trans. &amp;amp; Eds.). Cambridge University Press. &lt;strong&gt;Sections I–II&lt;/strong&gt;.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Recommended:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Part II European Philosophy after Kant</title>
+				<link>https://hsherl.github.io/teaching/supervisions/epk/</link>
+				<pubDate>Tue, 18 Oct 2022 00:00:00 +0000</pubDate>
+				<guid>https://hsherl.github.io/teaching/supervisions/epk/</guid>
+				<description>&lt;p&gt;Links: &lt;a href=&#34;https://hsherl.github.io/teaching&#34;&gt;all supervision subjects&lt;/a&gt;;  &lt;a href=&#34;https://hsherl.github.io/teaching/supervisions/&#34;&gt;supervision instructions&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Here are the topics, questions, and reading lists for the Part II European Philosophy after Kant supervisions in the Philosophy Tripos at Cambridge. Students must choose just one question per week when more than one is listed. Since there are three thinkers for the four weeks, students must choose two questions from one of them.&lt;/p&gt;&#xA;&lt;p&gt;The reading lists for Hegel and Nietzsche are available on Moodle.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Part II Philosophy of Mind</title>
+				<link>https://hsherl.github.io/teaching/supervisions/pom/</link>
+				<pubDate>Tue, 18 Oct 2022 00:00:00 +0000</pubDate>
+				<guid>https://hsherl.github.io/teaching/supervisions/pom/</guid>
+				<description>&lt;p&gt;Links: &lt;a href=&#34;https://hsherl.github.io/teaching&#34;&gt;all supervision subjects&lt;/a&gt;;  &lt;a href=&#34;https://hsherl.github.io/teaching/supervisions/&#34;&gt;supervision instructions&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Here are the topics, questions, and reading lists for the Part II Philosophy of Mind supervisions in the Philosophy Tripos at Cambridge. Students must choose just one question when more than one is listed. Only four topics will be covered.&lt;/p&gt;&#xA;&lt;h2 id=&#34;1-intentionality&#34;&gt;1 Intentionality&lt;/h2&gt;&#xA;&lt;p&gt;Question:&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&amp;lsquo;Thermostats really have beliefs and desires.&amp;rsquo; Discuss.&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;p&gt;Required reading:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Dennett, &amp;lsquo;Intentional systems&amp;rsquo;.&lt;/li&gt;&#xA;&lt;li&gt;Searle, &amp;lsquo;Minds, Brains, and Programs&amp;rsquo;.&lt;/li&gt;&#xA;&lt;li&gt;Haugeland, &amp;lsquo;Understanding: Dennett and Searle&amp;rsquo;.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;2-consciousness&#34;&gt;2 Consciousness&lt;/h2&gt;&#xA;&lt;p&gt;Question:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Part II Wittgenstein and His Successors</title>
+				<link>https://hsherl.github.io/teaching/supervisions/wah/</link>
+				<pubDate>Tue, 18 Oct 2022 00:00:00 +0000</pubDate>
+				<guid>https://hsherl.github.io/teaching/supervisions/wah/</guid>
+				<description>&lt;p&gt;Links: &lt;a href=&#34;https://hsherl.github.io/teaching&#34;&gt;all supervision subjects&lt;/a&gt;;  &lt;a href=&#34;https://hsherl.github.io/teaching/supervisions/&#34;&gt;supervision instructions&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Here are the topics, questions, and reading lists for the Part II Wittgenstein and His Successors supervisions in the Philosophy Tripos at Cambridge. Students must choose one question per week, each on a new topic (four in total, except for semester students), with at least one topic from each philosopher.&lt;/p&gt;&#xA;&lt;p&gt;This is only meant as a very introductory overview.&lt;/p&gt;&#xA;&lt;h1 id=&#34;1-austin&#34;&gt;1 Austin&lt;/h1&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;‘But if we are prepared to admit that there may be… some cases in which “delusive and veridical perceptions” really are indistinguishable, does this admission require us to drag in, or even let in sense-data?’. Does it?&lt;/li&gt;&#xA;&lt;li&gt;‘If the performance of an illocutionary act requires the securing of uptake, it follows, absurdly, that anyone who does not get uptake for their attempt at refusing consent has in fact consented.’ Is this a good objection to Austin’s claim about uptake?&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;h2 id=&#34;11-general&#34;&gt;1.1 General&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Austin, J. L. (1979). &lt;em&gt;Philosophical Papers&lt;/em&gt; (3rd ed.; J. O. Urmson &amp;amp; G. J. Warnock, Eds.). Oxford University Press.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;12-meaning-and-use&#34;&gt;1.2 Meaning and use&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Austin, J. L. (1979). The Meaning of a Word. In &lt;em&gt;Philosophical Papers&lt;/em&gt; (3rd ed.; J. O. Urmson &amp;amp; G. J. Warnock, Eds.). Oxford University Press.&lt;/li&gt;&#xA;&lt;li&gt;Austin, J. L. (1975). &lt;em&gt;How to Do Things with Words&lt;/em&gt; (2nd ed.; J. O. Urmson &amp;amp; M. Sbisà, Eds.). Clarendon Press.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;13-speech-acts&#34;&gt;1.3 Speech acts&lt;/h2&gt;&#xA;&lt;p&gt;Primary:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Philosophy of Economics</title>
+				<link>https://hsherl.github.io/teaching/supervisions/poe/</link>
+				<pubDate>Tue, 18 Oct 2022 00:00:00 +0000</pubDate>
+				<guid>https://hsherl.github.io/teaching/supervisions/poe/</guid>
+				<description>&lt;p&gt;Links: &lt;a href=&#34;https://hsherl.github.io/teaching&#34;&gt;all supervision subjects&lt;/a&gt;;  &lt;a href=&#34;https://hsherl.github.io/teaching/supervisions/&#34;&gt;supervision instructions&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;This paper is with HPS. As such, there is a standardised supervision guide for all students, which can be found either by asking your supervisor or by consulting Moodle.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Philosophy of Science</title>
+				<link>https://hsherl.github.io/teaching/supervisions/pos/</link>
+				<pubDate>Tue, 18 Oct 2022 00:00:00 +0000</pubDate>
+				<guid>https://hsherl.github.io/teaching/supervisions/pos/</guid>
+				<description>&lt;p&gt;Links: &lt;a href=&#34;https://hsherl.github.io/teaching&#34;&gt;all supervision subjects&lt;/a&gt;;  &lt;a href=&#34;https://hsherl.github.io/teaching/supervisions/&#34;&gt;supervision instructions&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Here are the topics, questions, and reading lists for the Part II Philosophy of Science supervisions in the Philosophy Tripos at Cambridge. Students must choose just one question when more than one is listed. Only four topics will be covered.&lt;/p&gt;&#xA;&lt;h1 id=&#34;1-biology&#34;&gt;1 Biology&lt;/h1&gt;&#xA;&lt;p&gt;Question:&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;How, if at all, can stating the function of a feature of an organism explain that feature?&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;p&gt;Primary reading:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Millikan, &amp;lsquo;In Defense of Proper Functions&amp;rsquo;.&lt;/li&gt;&#xA;&lt;li&gt;Neander, &amp;lsquo;Functions as Selected Effects: The Conceptual Analyst&amp;rsquo;s Defense&amp;rsquo;.&lt;/li&gt;&#xA;&lt;li&gt;Godfrey-Smith, &amp;lsquo;A Modern History Theory of Functions&amp;rsquo;.&lt;/li&gt;&#xA;&lt;li&gt;Garson, &amp;lsquo;Function and Teleology&amp;rsquo;.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Secondary reading:&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

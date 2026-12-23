@@ -130,9 +130,11 @@ sup,sub,a.footnote {
 	font-size:1.6ex;
 	color:#333;
 	height:0;
-	line-height:1;
-	vertical-align:super;
+	/* raise with top, not vertical-align, so markers don't stretch the line */
+	line-height:0;
+	vertical-align:baseline;
 	position:relative;
+	top:-.45em;
 	padding:0 1px;
 	-moz-border-radius:3px;
 	-webkit-border-radius:3px;
@@ -143,6 +145,7 @@ sup,sub,a.footnote {
 }
 
 sup a,sub a,a.footnote a {
+	line-height:0;
 	-webkit-transition-timing-function:ease-in-out;
 	-webkit-transition-duration:200ms;
 	-moz-transition-timing-function:ease-in-out;

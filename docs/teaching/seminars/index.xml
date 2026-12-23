@@ -1,59 +1,38 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Seminars on Henrik Røed Sherling</title>
-    <link>https://hsherl.github.io/teaching/seminars/</link>
-    <description>Recent content in Seminars on Henrik Røed Sherling</description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>en-gb</language>
-    <lastBuildDate>Fri, 16 Dec 2022 00:00:00 +0000</lastBuildDate><atom:link href="https://hsherl.github.io/teaching/seminars/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Part IB Epistemology and Metaphysics of Science</title>
-      <link>https://hsherl.github.io/teaching/seminars/ems/</link>
-      <pubDate>Fri, 16 Dec 2022 00:00:00 +0000</pubDate>
-      
-      <guid>https://hsherl.github.io/teaching/seminars/ems/</guid>
-      <description>Back to all seminars.
-Part IB Epistemology and Metaphysics of Science Laws of Nature
-Week 2: Causation
-Hume, D. (1902). An Enquiry Concerning Human Understanding. Project Gutenberg. Section VII. Week 3: Laws
-Bird, A. (2007). Nature’s Metaphysics: Laws and Properties. Oxford University Press. Chapters 1 and 9. Reductionism
-Week 4: Nagelian Reduction
-Dizadji-Bahmani, F., Frigg, R., &amp;amp; Hartmann, S. (2010). Who’s Afraid of Nagelian Reduction? Erkenntnis, 73(3), 393–412. Pragmatism
-Week 5: Peirce</description>
-    </item>
-    
-    <item>
-      <title>Part IB Ethics</title>
-      <link>https://hsherl.github.io/teaching/seminars/ethics/</link>
-      <pubDate>Fri, 16 Dec 2022 00:00:00 +0000</pubDate>
-      
-      <guid>https://hsherl.github.io/teaching/seminars/ethics/</guid>
-      <description>Back to all seminars.
-Part IB Ethics Virtue Ethics
-Week 2: Nicomachean Ethics
-Aristotle. (2009). Nicomachean Ethics (W. D. Ross, Trans.; L. Brown, Ed.). Oxford University Press. Books 2 (Chapters 1–7) and 6 (Chapters 9–11). Early Modern Moral Philosophy
-Weeks 3 &amp;amp; 4: Rationalism and Sentimentalism
-Gill, M. (2007). Moral Rationalism vs. Moral Sentimentalism: Is Morality More Like Math or Beauty? Philosophy Compass, 2(1), 16–30. Week 3: Rationalism
-Schneewind, J. B.</description>
-    </item>
-    
-    <item>
-      <title>Part IB History of Analytic Philosophy</title>
-      <link>https://hsherl.github.io/teaching/seminars/hap/</link>
-      <pubDate>Fri, 16 Dec 2022 00:00:00 +0000</pubDate>
-      
-      <guid>https://hsherl.github.io/teaching/seminars/hap/</guid>
-      <description>Back to all seminars.
-Part IB History of Analytic Philosophy Frege
-Week 2:
-Frege, G. (1948). Sense and Reference. The Philosophical Review, 57(3), 209–230. [JSTOR] Week 3:
-Frege, G. (1956). The Thought: A Logical Inquiry. Mind, 65(259), 289–311. [JSTOR] Russell
-Week 4:
-Russell, B. (1910). Knowledge by Acquaintance and Knowledge by Description. Proceedings of the Aristotelian Society, 11, 108–128. [JSTOR] Ramsey
-Week 5:
-Ramsey, F. P. (1927). Symposium: Facts and Propositions.</description>
-    </item>
-    
-  </channel>
+	<channel>
+		<title>Seminars on Henrik Røed Sherling</title>
+		<link>https://hsherl.github.io/teaching/seminars/</link>
+		<description>Recent content in Seminars on Henrik Røed Sherling</description>
+		<generator>Hugo</generator>
+		<language>en-gb</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 16 Dec 2022 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://hsherl.github.io/teaching/seminars/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Part IB Epistemology and Metaphysics of Science</title>
+				<link>https://hsherl.github.io/teaching/seminars/ems/</link>
+				<pubDate>Fri, 16 Dec 2022 00:00:00 +0000</pubDate>
+				<guid>https://hsherl.github.io/teaching/seminars/ems/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;../&#34;&gt;Back to all seminars&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;h1 id=&#34;part-ib-epistemology-and-metaphysics-of-science&#34;&gt;Part IB Epistemology and Metaphysics of Science&lt;/h1&gt;&#xA;&lt;p&gt;&lt;strong&gt;Laws of Nature&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;Week 2: Causation&lt;/em&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Hume, D. (1902). &lt;em&gt;An Enquiry Concerning Human Understanding&lt;/em&gt;. Project Gutenberg. Section VII.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;em&gt;Week 3: Laws&lt;/em&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Bird, A. (2007). &lt;em&gt;Nature’s Metaphysics: Laws and Properties&lt;/em&gt;. Oxford University Press. Chapters 1 and 9.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;strong&gt;Reductionism&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;Week 4: Nagelian Reduction&lt;/em&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Dizadji-Bahmani, F., Frigg, R., &amp;amp; Hartmann, S. (2010). Who’s Afraid of Nagelian Reduction? &lt;em&gt;Erkenntnis&lt;/em&gt;, 73(3), 393–412.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;strong&gt;Pragmatism&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;Week 5: Peirce&lt;/em&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Part IB Ethics</title>
+				<link>https://hsherl.github.io/teaching/seminars/ethics/</link>
+				<pubDate>Fri, 16 Dec 2022 00:00:00 +0000</pubDate>
+				<guid>https://hsherl.github.io/teaching/seminars/ethics/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;../&#34;&gt;Back to all seminars&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;h1 id=&#34;part-ib-ethics&#34;&gt;Part IB Ethics&lt;/h1&gt;&#xA;&lt;p&gt;&lt;strong&gt;Virtue Ethics&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;Week 2: Nicomachean Ethics&lt;/em&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Aristotle. (2009). &lt;em&gt;Nicomachean Ethics&lt;/em&gt; (W. D. Ross, Trans.; L. Brown, Ed.). Oxford University Press. Books 2 (Chapters 1–7) and 6 (Chapters 9–11).&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;strong&gt;Early Modern Moral Philosophy&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;Weeks 3 &amp;amp; 4: Rationalism and Sentimentalism&lt;/em&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Gill, M. (2007). Moral Rationalism vs. Moral Sentimentalism: Is Morality More Like Math or Beauty? &lt;em&gt;Philosophy Compass&lt;/em&gt;, 2(1), 16–30.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;em&gt;Week 3: Rationalism&lt;/em&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Schneewind, J. B. (2003). &lt;em&gt;Moral Philosophy from Montaigne to Kant&lt;/em&gt;. Cambridge University Press. Chapter on Gottfried Wilhelm Leibniz.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;em&gt;Week 4: Sentimentalism&lt;/em&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Part IB History of Analytic Philosophy</title>
+				<link>https://hsherl.github.io/teaching/seminars/hap/</link>
+				<pubDate>Fri, 16 Dec 2022 00:00:00 +0000</pubDate>
+				<guid>https://hsherl.github.io/teaching/seminars/hap/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;../&#34;&gt;Back to all seminars&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;h1 id=&#34;part-ib-history-of-analytic-philosophy&#34;&gt;Part IB History of Analytic Philosophy&lt;/h1&gt;&#xA;&lt;p&gt;&lt;strong&gt;Frege&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;Week 2&lt;/em&gt;:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Frege, G. (1948). Sense and Reference. &lt;em&gt;The Philosophical Review&lt;/em&gt;, 57(3), 209–230. [&lt;a href=&#34;https://www.jstor.org/stable/2181485&#34;&gt;JSTOR&lt;/a&gt;]&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;em&gt;Week 3&lt;/em&gt;:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Frege, G. (1956). The Thought: A Logical Inquiry. &lt;em&gt;Mind&lt;/em&gt;, 65(259), 289–311. [&lt;a href=&#34;https://www.jstor.org/stable/2251513&#34;&gt;JSTOR&lt;/a&gt;]&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;strong&gt;Russell&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;Week 4&lt;/em&gt;:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Russell, B. (1910). Knowledge by Acquaintance and Knowledge by Description. &lt;em&gt;Proceedings of the Aristotelian Society&lt;/em&gt;, 11, 108–128. [&lt;a href=&#34;https://www.jstor.org/stable/4543805&#34;&gt;JSTOR&lt;/a&gt;]&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;strong&gt;Ramsey&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;Week 5&lt;/em&gt;:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Ramsey, F. P. (1927). Symposium: Facts and Propositions. &lt;em&gt;Proceedings of the Aristotelian Society, Supplementary Volumes&lt;/em&gt;, 7, 153–206. [&lt;a href=&#34;https://www.jstor.org/stable/4106403&#34;&gt;JSTOR&lt;/a&gt;]&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;strong&gt;Wittgenstein&lt;/strong&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

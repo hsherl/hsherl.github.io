@@ -198,6 +198,46 @@ article.article {
   border-bottom:1px solid #0578d5
 }
 
+/* Footnote numbers and the links back to them: grey, no underline, shared hover */
+.article-content sup[id^="fnref"],
+.article-content sup[id^="fnref"]:hover {
+  font-size: .7em;
+  top: -.5em;
+  padding: 0;
+  border: none;
+  background: transparent;
+}
+
+.article-content a.footnote-ref,
+.article-content a.footnote-backref {
+  position: relative;
+  /* negative margin cancels the padding, so the text spacing is unaffected */
+  padding: 3px 5px;
+  margin: 0 -4px;
+  border: none;
+  border-radius: 3px;
+  color: #888;
+  background: transparent;
+  transition: color 200ms ease-in-out, background 200ms ease-in-out;
+}
+
+.article-content a.footnote-ref:hover,
+.article-content a.footnote-ref:focus,
+.article-content a.footnote-backref:hover,
+.article-content a.footnote-backref:focus {
+  color: #0578d5;
+  /* see-through, so it doesn't cover the neighbouring text */
+  background: rgba(0, 0, 0, .07);
+}
+
+/* Invisible area that extends the click zone beyond the padding */
+.article-content a.footnote-ref::after,
+.article-content a.footnote-backref::after {
+  content: "";
+  position: absolute;
+  inset: -5px -4px;
+}
+
 .article-content hr {
   width: 150px;
   margin: 50px auto;
